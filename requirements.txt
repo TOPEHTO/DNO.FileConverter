@@ -1,0 +1,4 @@
+PyQt5>=5.15
+pypdf[crypto]>=4.3
+Pillow>=9.1
+reportlab>=3.6

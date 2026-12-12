@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KonqPopupMenu/Plugin
+MimeType=application/octet-stream;
+Actions=Convert;MakePDF;Merge;Zip;
+X-KDE-Submenu=DNO.FileConverter
+X-KDE-Protocols=file
+
+[Desktop Action Convert]
+Name=Преобразовать через DNO.FileConverter
+Icon=dno-fileconverter
+Exec=dno-fileconverter %F
+
+[Desktop Action MakePDF]
+Name=Создать PDF из изображений
+Icon=application-pdf
+Exec=dno-fileconverter --op images %F
+
+[Desktop Action Merge]
+Name=Объединить PDF
+Icon=application-pdf
+Exec=dno-fileconverter --op merge %F
+
+[Desktop Action Zip]
+Name=Сжать в ZIP
+Icon=package-x-generic
+Exec=dno-fileconverter --op zip %F

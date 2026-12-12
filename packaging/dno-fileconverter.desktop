@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=DNO.FileConverter
+Comment=Преобразование файлов, сканирование и работа с PDF
+Exec=dno-fileconverter %F
+Icon=dno-fileconverter
+Terminal=false
+Categories=Office;
+MimeType=application/pdf;image/png;image/jpeg;image/tiff;text/plain;application/vnd.openxmlformats-officedocument.wordprocessingml.document;

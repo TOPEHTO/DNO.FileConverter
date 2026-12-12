@@ -1,0 +1,10 @@
+#!/usr/bin/python3
+import os
+import sys
+sys.path.insert(0, '/usr/share/dno-fileconverter')
+os.environ['PYTHONPATH'] = '/usr/share/dno-fileconverter' + os.pathsep + os.environ.get('PYTHONPATH', '')
+from dno.__main__ import main
+try:
+    main()
+except Exception as exc:
+    sys.exit(f'Ошибка — {exc}')
